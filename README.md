@@ -24,7 +24,7 @@ Meu foco principal está em Backend Engineering, Arquitetura de Software e Quali
 
 ### Backend e Frameworks
 - Java: Spring Boot, Spring Data JPA, Maven
-- Python: Flask
+- Python: Flask, FastAPI
 - TypeScript/Node.js: NestJS, Express.js
 - Go: Gin Framework
 
@@ -38,8 +38,8 @@ Meu foco principal está em Backend Engineering, Arquitetura de Software e Quali
 - ORMs: Prisma ORM, Spring Data JPA
 
 ### QA, DevOps e Ferramentas
-- Testes: Appium, Robot Framework, Playwright, Python
-- CI/CD e Infraestrutura: Jenkins, Docker, Docker Compose
+- Testes: Appium, Robot Framework, Playwright, PyTest, Maestro
+- CI/CD e Infraestrutura: Jenkins, Docker, Docker Compose, GitHub Actions, Kubernetes
 - Controle de Versão: Git e GitHub
 
 ## Meus Projetos
